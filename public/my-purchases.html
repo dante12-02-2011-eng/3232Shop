@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="es"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#080a09">
+<title>Mis compras — TERMINAL ARG</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="/style.css"></head>
+<body class="purchases-page">
+<header class="topbar"><a class="wordmark" href="/" aria-label="Terminal ARG inicio"><img src="/logo.png" alt=""><span>TERMINAL</span><b>ARG</b></a>
+<nav class="main-nav"><a href="/">Inicio</a><a href="/products.html">Productos</a><a class="nav-active" href="/my-purchases.html">Mis compras</a><a href="/opiniones.html">Opiniones</a></nav>
+<div class="nav-actions"><a class="account-btn" href="/products.html">Explorar productos ↗</a></div></header>
+<main class="purchase-main"><a class="purchase-back" href="/">← Volver a la tienda</a><div id="purchaseApp">
+<section class="purchase-login" id="purchaseLogin"><div class="eyebrow">TERMINAL ARG / MI CUENTA</div><h2>Ingresá a tu cuenta</h2>
+<p>Iniciá sesión para consultar tus pedidos, ver el estado de tus compras y acceder a tus entregas.</p>
+<form id="purchaseLoginForm"><label>Email o usuario administrador<input name="email" required autocomplete="username" placeholder="tu@email.com"></label>
+<label>Contraseña<input name="password" type="password" required autocomplete="current-password" placeholder="Tu contraseña"></label>
+<button class="btn btn-primary">Ingresar a mis compras →</button></form>
+<p>¿Todavía no tenés cuenta? <a href="/" style="color:#dce4e8;text-decoration:underline">Creala desde Inicio</a>.</p></section>
+<section id="purchaseDashboard" class="hidden"><div class="purchase-welcome"><div class="eyebrow">BIENVENIDO DE NUEVO</div><h1 id="purchaseGreeting">Tu cuenta</h1></div>
+<div class="purchase-attention"><span class="attention-check">✓</span><span id="purchaseAttention">Tus pedidos y entregas están al día.</span></div>
+<div class="purchase-stats"><article class="purchase-stat"><small>Balance</small><strong id="purchaseBalance">$0.00</strong><button class="detail-copy" id="purchaseTopup" type="button">＋ Recargar</button></article>
+<article class="purchase-stat"><small>Orders</small><strong id="purchaseOrderCount">0</strong><span class="stat-sub">Pedidos realizados</span></article>
+<article class="purchase-stat"><small>Total spent</small><strong id="purchaseSpent">$0.00</strong><span class="stat-sub">Compras aprobadas</span></article></div>
+<div class="purchase-list-view" id="purchaseListView"><div class="purchase-section-title"><b>Recent orders</b><a href="/products.html">Seguir comprando ↗</a></div>
+<div class="order-list" id="purchaseOrderList"><div class="purchase-empty">Cargando tus compras...</div></div></div><section class="purchase-detail" id="purchaseDetail"></section></section>
+</div></main><div class="purchase-toast" id="purchaseToast"></div><script src="/my-purchases.js"></script></body></html>

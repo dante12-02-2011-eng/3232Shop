@@ -1,0 +1,128 @@
+{
+  "users": [
+    {
+      "id": "66fd9fba701c04be",
+      "username": "test",
+      "email": "cuentaparainvitacion1@hotmail.com",
+      "password": "$2a$10$HIGf8ceYVmlpweSSgViO.OBEJ315YOMxphGwOjtiOyiZzVNRj0gL2",
+      "balance": 0,
+      "createdAt": "2026-11-23T14:12:25.919Z"
+    },
+    {
+      "id": "f1fb2b9db2e6b8c0",
+      "username": "admin",
+      "email": "dante12-02-2011@hotmail.com",
+      "password": "$2a$10$ArpgrZBrDrcRp4fp5z7OcefLPzXzMuoYewClWYbxHEqlDJE/4hhLq",
+      "balance": 0,
+      "createdAt": "2026-11-28T17:12:07.990Z"
+    }
+  ],
+  "products": [
+    {
+      "id": "p1",
+      "name": "Windows 11 Pro",
+      "category": "Software",
+      "description": "Licencia digital con entrega rápida y soporte.",
+      "accentColor": "red",
+      "image": "",
+      "variants": [
+        {
+          "id": "v1",
+          "name": "1 PC",
+          "price": 3500,
+          "stock": 0,
+          "accounts": []
+        },
+        {
+          "id": "v2",
+          "name": "2 PC",
+          "price": 5900,
+          "stock": 1,
+          "accounts": [
+            "test"
+          ]
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": "p2",
+      "name": "Netflix Premium",
+      "category": "Streaming",
+      "description": "Cuenta digital. Consultá disponibilidad antes de comprar.",
+      "image": "",
+      "variants": [
+        {
+          "id": "v3",
+          "name": "30 días",
+          "price": 4200,
+          "stock": 0,
+          "accounts": []
+        },
+        {
+          "id": "v4",
+          "name": "Compartida",
+          "price": 2200,
+          "stock": 0,
+          "accounts": []
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": "p3",
+      "name": "Discord Nitro",
+      "category": "Discord",
+      "description": "Producto digital con entrega luego de la aprobación.",
+      "image": "",
+      "variants": [
+        {
+          "id": "v5",
+          "name": "1 mes",
+          "price": 6500,
+          "stock": 0,
+          "accounts": []
+        }
+      ],
+      "active": true
+    }
+  ],
+  "orders": [
+    {
+      "id": "TA-MWTCIYAR",
+      "userId": "66fd9fba701c04be",
+      "username": "test",
+      "items": [
+        {
+          "productId": "p1",
+          "productName": "Windows 11 Pro",
+          "variantId": "v1",
+          "variantName": "1 PC",
+          "quantity": 1,
+          "unitPrice": 3500
+        }
+      ],
+      "total": 3500,
+      "method": "mp",
+      "reference": "321312",
+      "status": "approved",
+      "createdAt": "2026-11-23T14:13:23.619Z",
+      "delivery": [
+        {
+          "product": "Windows 11 Pro",
+          "variant": "1 PC",
+          "account": "test"
+        }
+      ],
+      "approvedAt": "2026-11-23T14:13:31.474Z"
+    }
+  ],
+  "topups": [],
+  "settings": {
+    "storeName": "TERMINAL ARG",
+    "mpAlias": "terminal.arg.mp",
+    "ltcWallet": "PEGAR_TU_WALLET_LTC",
+    "discord": "https://discord.gg/ASTRALARG"
+  },
+  "feedback": []
+}

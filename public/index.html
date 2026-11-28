@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080a09"><meta name="description" content="Terminal ARG — tienda digital de cuentas, suscripciones y productos digitales.">
+<title>TERMINAL ARG — Tienda Digital</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="site-glow"></div>
+<header class="topbar">
+  <a class="wordmark" href="/" aria-label="Terminal ARG inicio"><img src="/logo.png" alt=""><span>TERMINAL</span><b>ARG</b></a>
+  <nav class="main-nav" aria-label="Navegación principal"><a class="nav-active" href="/">Inicio</a><a href="/products.html">Catálogo</a><a href="/my-purchases.html">Mis compras</a><a href="/opiniones.html">Opiniones</a><a href="#faq">Ayuda</a></nav>
+  <div class="nav-actions"><span class="currency-chip">ARS <i>·</i> Argentina</span><button class="account-btn" id="accountBtn"><span class="user-icon">♙</span><span>Ingresar</span></button><button class="cart-icon" id="cartBtn" aria-label="Abrir carrito"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.1 11.2a2 2 0 0 0 2 1.6h8.7a2 2 0 0 0 1.9-1.4L22 8H6"/><circle cx="10" cy="20" r="1.2"/><circle cx="18" cy="20" r="1.2"/></svg><i id="cartCount">0</i></button><button class="mobile-menu" id="menuBtn" aria-label="Abrir menú">☰</button></div>
+</header>
+<main>
+<section class="hero wrap" id="home">
+ <div class="hero-copy">
+  <div class="eyebrow"><span class="pulse"></span> TIENDA DIGITAL OFICIAL <span class="eyebrow-dot">·</span> ARGENTINA</div>
+  <h1>Todo lo que buscás,<br><em>en un solo lugar.</em></h1>
+  <p class="hero-lead">Cuentas, suscripciones y productos digitales con precios claros, atención personalizada y una compra simple de principio a fin.</p>
+  <div class="hero-actions"><a class="btn btn-primary" href="/products.html">Explorar catálogo <span>↗</span></a><a class="btn btn-secondary" id="discordBtn" href="https://discord.gg/ASTRALARG" target="_blank" rel="noreferrer"><span class="discord-mark">◉</span> Discord oficial</a></div>
+  <div class="hero-micro"><span><i>✓</i> Compra simple</span><span><i>✓</i> Precios en ARS</span><span><i>✓</i> Soporte directo</span></div>
+ </div>
+ <div class="hero-side">
+  <div class="hero-panel">
+   <div class="panel-topline"><span>TERMINAL / MARKETPLACE</span><span class="live-status"><i></i> ONLINE</span></div>
+   <div class="hero-graphic"><div class="graphic-ring ring-one"></div><div class="graphic-ring ring-two"></div><div class="graphic-orb"><span class="orb-core"></span><span class="orb-shine"></span></div><div class="graphic-cross cross-one">✳</div><div class="graphic-cross cross-two">✦</div></div>
+   <div class="hero-panel-bottom"><div><small>EXPLORÁ NUEVAS OPCIONES</small><b>Tu próxima compra empieza acá.</b></div><span class="panel-arrow">↗</span></div>
+  </div>
+  <div class="hero-floating float-top"><span class="float-icon">✦</span><span><b>Selección digital</b><small>Productos destacados</small></span></div>
+  <div class="hero-floating float-bottom"><span class="float-icon">⌁</span><span><b>Atención cercana</b><small>Estamos para ayudarte</small></span></div>
+ </div>
+</section>
+<section class="products-section wrap" id="products">
+ <div class="section-top"><div><div class="eyebrow">CATÁLOGO OFICIAL</div><h2>Productos destacados</h2><p>Una selección para que encuentres lo que necesitás.</p></div><a class="text-link" href="/products.html">Ver todo el catálogo <span>→</span></a></div>
+ <div class="catalog-tools home-catalog-tools"><label class="search-box"><span>⌕</span><input id="productSearch" type="search" placeholder="Buscar productos..." autocomplete="off"></label><label class="stock-toggle"><input id="stockOnly" type="checkbox"><span>Solo en stock</span></label></div>
+ <div class="filters home-filters" id="filters"></div><div id="categoryBanner" class="category-banner home-category-banner"></div>
+ <div class="product-grid" id="productGrid"><div class="loading">Cargando productos...</div></div>
+ <div class="catalog-bottom"><span>¿Buscás algo en particular?</span><a class="btn btn-secondary" href="/products.html">Ver todos los productos <span>→</span></a></div>
+</section>
+<section class="my-orders-section wrap" id="my-purchases">
+ <div class="section-top"><div><div class="eyebrow">TU CUENTA</div><h2>Mis compras.</h2><p>Consultá tus pedidos, revisá sus estados y accedé a los datos de tus entregas.</p></div><a class="btn btn-primary" href="/my-purchases.html">Abrir mis compras <span>↗</span></a></div>
+</section>
+<section class="faq-section wrap" id="faq"><div class="section-top"><div><div class="eyebrow">CENTRO DE AYUDA</div><h2>Preguntas frecuentes</h2><p>Respuestas rápidas para comprar con tranquilidad.</p></div></div><div class="faq-list"><details><summary>¿Cómo realizo una compra?</summary><p>Elegí un producto, seleccioná la variante disponible y agregalo al carrito. Después iniciá sesión y completá los datos del pedido.</p></details><details><summary>¿Cómo recibo mi producto?</summary><p>Cuando el pedido sea aprobado, vas a poder consultar los datos de entrega desde la sección Mi cuenta, dentro de Mis compras.</p></details><details><summary>¿Qué medios de pago puedo utilizar?</summary><p>Los medios habilitados aparecen al finalizar la compra. La tienda puede ofrecer Mercado Pago, Litecoin y saldo Terminal.</p></details><details><summary>¿Dónde consulto el estado de mi pedido?</summary><p>Ingresá a Mi cuenta y revisá la sección Mis compras para ver los pedidos pendientes, aprobados o rechazados.</p></details><details><summary>¿Necesito ayuda?</summary><p>Podés comunicarte con el equipo desde el Discord oficial de TERMINAL ARG.</p></details></div></section>
+</main>
+<footer class="site-footer"><a class="footer-wordmark" href="/"><img src="/logo.png" alt="">TERMINAL <b>ARG</b></a><span>© 2026 TERMINAL ARG. Todos los derechos reservados.</span><a href="/opiniones.html">Opiniones</a><a id="discordBtn2" href="https://discord.gg/ASTRALARG" target="_blank" rel="noreferrer">Discord oficial ↗</a></footer>
+
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="cartDrawer"><div class="drawer-head"><div><small>TERMINAL / CHECKOUT</small><h2>Tu carrito</h2></div><button class="close" data-close>×</button></div><div id="cartItems" class="cart-items"></div><div class="cart-bottom"><div class="total-row"><span>Total</span><b id="cartTotal">$0</b></div><button class="btn btn-primary full" id="checkoutBtn">Continuar al pago →</button></div></aside>
+<div class="modal" id="authModal"><button class="close modal-close" data-close>×</button><div class="eyebrow">MI CUENTA / TERMINAL</div><h2 id="authTitle">Ingresar</h2><p class="muted" id="authDesc">Ingresá para gestionar tus compras y saldo.</p><form id="authForm"><div id="registerFields" class="hidden"><label>Usuario<input name="username" placeholder="Tu usuario"></label></div><label>Email<input name="email" type="text" required placeholder="tu@email.com o usuario admin"></label><label>Contraseña<input name="password" type="password" required placeholder="••••••••"></label><button class="btn btn-primary full" id="authSubmit">Ingresar</button></form><button class="text-btn" id="toggleAuth">¿No tenés cuenta? Crear cuenta</button><div id="accountInfo" class="hidden"></div></div>
+<div class="modal product-modal" id="productModal"><button class="close modal-close" data-close>×</button><div id="productDetail"></div></div>
+<div class="modal checkout-modal" id="checkoutModal"><button class="close modal-close" data-close>×</button><div class="eyebrow">ÚLTIMO PASO</div><h2>Finalizar compra</h2><div id="checkoutSummary"></div><form id="checkoutForm"><label>Método de pago<select name="method" id="payMethod"><option value="mp">Mercado Pago</option><option value="ltc">Litecoin (LTC)</option><option value="balance">Saldo Terminal</option></select></label><div class="payment-info" id="paymentInfo"></div><label>Comprobante / referencia / TXID<input name="reference" required placeholder="Pegá el ID o referencia del pago"></label><button class="btn btn-primary full">Enviar pedido para aprobación</button></form></div>
+<div class="modal topup-modal" id="topupModal"><button class="close modal-close" data-close>×</button><div class="eyebrow">SALDO TERMINAL</div><h2>Recargar saldo</h2><form id="topupForm"><label>Monto en ARS<input type="number" name="amount" min="100" placeholder="Ej: 5000" required></label><label>Método<select name="method"><option value="mp">Mercado Pago</option><option value="ltc">Litecoin (LTC)</option></select></label><label>Comprobante / referencia<input name="reference" required placeholder="ID de operación o TXID"></label><button class="btn btn-primary full">Solicitar recarga</button></form></div>
+<div class="toast" id="toast"></div><script src="/app.js"></script>
+</body></html>
